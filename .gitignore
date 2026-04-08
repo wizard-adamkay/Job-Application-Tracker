@@ -1,0 +1,56 @@
+
+# General
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+
+# .NET / ASP.NET Core
+**/bin/
+**/obj/
+**/out/
+**/publish/
+*.log
+*.nupkg
+artifacts/
+*.dbmdl
+*.jfm
+*.pfx
+*.publishsettings
+*.mdf
+*.ldf
+
+# local-only config
+appsettings.Development.json
+
+
+# Node / React
+**/node_modules/
+**/dist/
+**/build/
+**/.cache/
+**/.parcel-cache/
+**/.vite/
+**/coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+
+# Editors
+.vscode/
+.idea/

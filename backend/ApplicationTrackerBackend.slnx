@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ApplicationTrackerBackend.API/ApplicationTrackerBackend.API.csproj" Id="5b51c201-098c-4f1d-b7d6-ca5ff9b72a63" />
+  <Project Path="ApplicationTrackerBackend.Data/ApplicationTrackerBackend.Data.csproj" Id="a22ebddc-58dd-4b2c-ba24-8787bdc670cb" />
+</Solution>
